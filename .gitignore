@@ -1,0 +1,4 @@
+.DS_Store
+.chroma/
+__pycache__/
+*.pyc
